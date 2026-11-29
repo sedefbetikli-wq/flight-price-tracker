@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-11-29T06:52:54.843018+00:00",
-  "airport": "STR",
+  "checked_at_utc": "2026-11-29T09:44:58.198705+00:00",
+  "airport": "FKB",
   "api_requests": 1,
   "results": [],
-  "error": "Empty results for departure_id: \"STR\"."
+  "error": null
 }
