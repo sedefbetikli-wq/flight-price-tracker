@@ -1,7 +1,19 @@
 {
-  "checked_at_utc": "2026-11-30T03:57:12.167686+00:00",
-  "airport": "HHN",
+  "checked_at_utc": "2026-11-30T07:13:53.205696+00:00",
+  "airport": "STR",
   "api_requests": 1,
-  "results": [],
-  "error": "Empty results for departure_id: \"HHN\"."
+  "results": [
+    {
+      "origin": "STR",
+      "destination": "RMO",
+      "city": "Chișinău",
+      "country": "Moldova",
+      "departure_date": "2027-02-19",
+      "return_date": "2027-02-22",
+      "explore_total_eur": 57,
+      "source": "Google Flights Explore",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTE5agcIARIDU1RSGhUSCjIwMjctMDItMjJyBwgBEgNTVFJAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjc3"
+    }
+  ],
+  "error": null
 }
