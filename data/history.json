@@ -339,5 +339,16 @@
     "explore_total_eur": 50,
     "source": "Google Flights Explore",
     "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTIyagcIARIDSEhOGhUSCjIwMjctMDEtMjRyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw"
+  },
+  {
+    "origin": "HHN",
+    "destination": "KIR",
+    "city": "Kerry",
+    "country": "Ireland",
+    "departure_date": "2026-12-11",
+    "return_date": "2026-12-13",
+    "explore_total_eur": 54,
+    "source": "Google Flights Explore",
+    "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI2LTEyLTExagcIARIDSEhOGhUSCjIwMjYtMTItMTNyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2"
   }
 ]
