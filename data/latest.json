@@ -1,30 +1,7 @@
 {
-  "checked_at_utc": "2026-12-08T21:45:36.669714+00:00",
-  "airport": "FKB",
+  "checked_at_utc": "2026-12-09T00:59:53.865721+00:00",
+  "airport": "FRA",
   "api_requests": 1,
-  "results": [
-    {
-      "origin": "FKB",
-      "destination": "VLC",
-      "city": "València",
-      "country": "Spain",
-      "departure_date": "2027-01-16",
-      "return_date": "2027-01-18",
-      "explore_total_eur": 43,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE2agcIARIDRktCGhUSCjIwMjctMDEtMThyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2"
-    },
-    {
-      "origin": "FKB",
-      "destination": "SVQ",
-      "city": "Seville",
-      "country": "Spain",
-      "departure_date": "2027-01-15",
-      "return_date": "2027-01-17",
-      "explore_total_eur": 59,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE1agcIARIDRktCGhUSCjIwMjctMDEtMTdyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5ZjNj"
-    }
-  ],
+  "results": [],
   "error": null
 }
