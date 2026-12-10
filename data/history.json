@@ -614,5 +614,16 @@
     "explore_total_eur": 58,
     "source": "Google Flights Explore",
     "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTE1agcIARIDRktCGhUSCjIwMjctMDEtMTdyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5ZjNj"
+  },
+  {
+    "origin": "HHN",
+    "destination": "AGP",
+    "city": "Granada",
+    "country": "Spain",
+    "departure_date": "2027-01-22",
+    "return_date": "2027-01-25",
+    "explore_total_eur": 52,
+    "source": "Google Flights Explore",
+    "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTIyagcIARIDSEhOGhUSCjIwMjctMDEtMjVyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA5anEw"
   }
 ]
