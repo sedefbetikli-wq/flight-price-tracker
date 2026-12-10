@@ -1,30 +1,7 @@
 {
-  "checked_at_utc": "2026-12-10T04:37:02.634899+00:00",
-  "airport": "HHN",
+  "checked_at_utc": "2026-12-10T07:36:59.924135+00:00",
+  "airport": "STR",
   "api_requests": 1,
-  "results": [
-    {
-      "origin": "HHN",
-      "destination": "STN",
-      "city": "London",
-      "country": "United Kingdom",
-      "departure_date": "2027-01-29",
-      "return_date": "2027-02-01",
-      "explore_total_eur": 30,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDSEhOGhUSCjIwMjctMDItMDFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
-    },
-    {
-      "origin": "HHN",
-      "destination": "KIR",
-      "city": "Kerry",
-      "country": "Ireland",
-      "departure_date": "2027-02-19",
-      "return_date": "2027-02-21",
-      "explore_total_eur": 44,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTE5agcIARIDSEhOGhUSCjIwMjctMDItMjFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2"
-    }
-  ],
+  "results": [],
   "error": null
 }
