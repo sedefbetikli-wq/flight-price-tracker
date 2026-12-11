@@ -1,19 +1,7 @@
 {
-  "checked_at_utc": "2026-12-11T04:30:28.127355+00:00",
-  "airport": "HHN",
+  "checked_at_utc": "2026-12-11T07:30:45.219186+00:00",
+  "airport": "STR",
   "api_requests": 1,
-  "results": [
-    {
-      "origin": "HHN",
-      "destination": "KIR",
-      "city": "Kerry",
-      "country": "Ireland",
-      "departure_date": "2027-01-29",
-      "return_date": "2027-01-31",
-      "explore_total_eur": 44,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDSEhOGhUSCjIwMjctMDEtMzFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2"
-    }
-  ],
+  "results": [],
   "error": null
 }
