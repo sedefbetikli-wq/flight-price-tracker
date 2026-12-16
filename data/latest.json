@@ -1,7 +1,7 @@
 {
-  "checked_at_utc": "2026-12-16T12:39:18.620577+00:00",
-  "airport": "FRA",
+  "checked_at_utc": "2026-12-16T15:31:42.238864+00:00",
+  "airport": "HHN",
   "api_requests": 1,
   "results": [],
-  "error": null
+  "error": "Empty results for departure_id: \"HHN\"."
 }
