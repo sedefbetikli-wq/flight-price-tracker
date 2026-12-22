@@ -1,7 +1,19 @@
 {
-  "checked_at_utc": "2026-12-22T02:31:34.446617+00:00",
-  "airport": "FRA",
+  "checked_at_utc": "2026-12-22T09:47:54.142289+00:00",
+  "airport": "FKB",
   "api_requests": 1,
-  "results": [],
+  "results": [
+    {
+      "origin": "FKB",
+      "destination": "VLC",
+      "city": "València",
+      "country": "Spain",
+      "departure_date": "2027-02-20",
+      "return_date": "2027-02-21",
+      "explore_total_eur": 45,
+      "source": "Google Flights Explore",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDRktCGhUSCjIwMjctMDItMjFyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBoM3R2"
+    }
+  ],
   "error": null
 }
