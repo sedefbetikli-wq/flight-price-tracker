@@ -1,19 +1,8 @@
 {
-  "checked_at_utc": "2026-12-28T10:46:55.224545+00:00",
+  "checked_at_utc": "2026-12-28T21:56:08.529258+00:00",
   "airport": "FKB",
   "api_requests": 1,
   "results": [
-    {
-      "origin": "FKB",
-      "destination": "STN",
-      "city": "London",
-      "country": "United Kingdom",
-      "departure_date": "2027-02-26",
-      "return_date": "2027-02-28",
-      "explore_total_eur": 36,
-      "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRktCGhUSCjIwMjctMDItMjhyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
-    },
     {
       "origin": "FKB",
       "destination": "VLC",
