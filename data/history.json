@@ -1098,5 +1098,16 @@
     "explore_total_eur": 60,
     "source": "Google Flights Explore",
     "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDU1RSGhUSCjIwMjctMDItMDFyBwgBEgNTVFJAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBmbjc3"
+  },
+  {
+    "origin": "FKB",
+    "destination": "STN",
+    "city": "London",
+    "country": "United Kingdom",
+    "departure_date": "2027-02-26",
+    "return_date": "2027-02-28",
+    "explore_total_eur": 36,
+    "source": "Google Flights Explore",
+    "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRktCGhUSCjIwMjctMDItMjhyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
   }
 ]
