@@ -1109,5 +1109,27 @@
     "explore_total_eur": 36,
     "source": "Google Flights Explore",
     "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRktCGhUSCjIwMjctMDItMjhyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+  },
+  {
+    "origin": "HHN",
+    "destination": "STN",
+    "city": "London",
+    "country": "United Kingdom",
+    "departure_date": "2027-02-26",
+    "return_date": "2027-03-01",
+    "explore_total_eur": 36,
+    "source": "Google Flights Explore",
+    "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDSEhOGhUSCjIwMjctMDMtMDFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+  },
+  {
+    "origin": "HHN",
+    "destination": "KIR",
+    "city": "Kerry",
+    "country": "Ireland",
+    "departure_date": "2027-01-29",
+    "return_date": "2027-01-31",
+    "explore_total_eur": 50,
+    "source": "Google Flights Explore",
+    "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDSEhOGhUSCjIwMjctMDEtMzFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2"
   }
 ]
