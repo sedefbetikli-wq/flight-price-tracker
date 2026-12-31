@@ -1,7 +1,19 @@
 {
-  "checked_at_utc": "2026-12-31T13:49:39.420275+00:00",
-  "airport": "FRA",
+  "checked_at_utc": "2026-12-31T21:10:41.565951+00:00",
+  "airport": "FKB",
   "api_requests": 1,
-  "results": [],
+  "results": [
+    {
+      "origin": "FKB",
+      "destination": "STN",
+      "city": "London",
+      "country": "United Kingdom",
+      "departure_date": "2027-02-26",
+      "return_date": "2027-02-28",
+      "explore_total_eur": 41,
+      "source": "Google Flights Explore",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRktCGhUSCjIwMjctMDItMjhyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+    }
+  ],
   "error": null
 }
