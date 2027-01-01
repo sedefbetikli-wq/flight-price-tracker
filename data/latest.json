@@ -1,18 +1,40 @@
 {
-  "checked_at_utc": "2026-12-31T21:10:41.565951+00:00",
-  "airport": "FKB",
+  "checked_at_utc": "2027-01-01T05:08:27.069134+00:00",
+  "airport": "HHN",
   "api_requests": 1,
   "results": [
     {
-      "origin": "FKB",
+      "origin": "HHN",
       "destination": "STN",
       "city": "London",
       "country": "United Kingdom",
-      "departure_date": "2027-02-26",
-      "return_date": "2027-02-28",
-      "explore_total_eur": 41,
+      "departure_date": "2027-02-27",
+      "return_date": "2027-03-01",
+      "explore_total_eur": 35,
       "source": "Google Flights Explore",
-      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI2agcIARIDRktCGhUSCjIwMjctMDItMjhyBwgBEgNGS0JAAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTI3agcIARIDSEhOGhUSCjIwMjctMDMtMDFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA0anBs"
+    },
+    {
+      "origin": "HHN",
+      "destination": "FCO",
+      "city": "Rome",
+      "country": "Italy",
+      "departure_date": "2027-02-20",
+      "return_date": "2027-02-22",
+      "explore_total_eur": 53,
+      "source": "Google Flights Explore",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAyLTIwagcIARIDSEhOGhUSCjIwMjctMDItMjJyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzA2YzYy"
+    },
+    {
+      "origin": "HHN",
+      "destination": "KIR",
+      "city": "Kerry",
+      "country": "Ireland",
+      "departure_date": "2027-01-29",
+      "return_date": "2027-01-31",
+      "explore_total_eur": 56,
+      "source": "Google Flights Explore",
+      "link": "https://www.google.com/travel/explore?hl=en&gl=de&curr=EUR&tfs=CBwQAxoVEgoyMDI3LTAxLTI5agcIARIDSEhOGhUSCjIwMjctMDEtMzFyBwgBEgNISE5AAUgBcAGCAQsI____________AZgBAbIBDioMCAMSCC9tLzBtX3c2"
     }
   ],
   "error": null
